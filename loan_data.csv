@@ -1,0 +1,11 @@
+Gender,Married,Dependents,Education,Self_Employed,Applicant Income,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,Loan_Status
+"Male            Yes,0,Graduate,No,5000,0,150,360,1,Urban,Y",Yes,0,Graduate,No,5000,0,150,360,1,Urban,Y
+"Male              Yes,1,Graduate,No,3000,1500,120,360,1,Rural,Y",Yes,1,Graduate,No,3000,1500,120,360,1,Rural,Y
+Female   ,No,0,Graduate,No,4000,0,100,360,1,Urban,Y
+Male ,Yes,2,Graduate,Yes,6000,2000,200,360,1,Semiurban,Y
+Male ,No,0,Not Graduate,No,2500,0,90,360,0,Rural,N
+Female ,Yes,1,Graduate,No,3500,1500,130,360,1,Semiurban,Y
+Male,Yes,                       3+,Graduate,Yes,8000,0,250,360,1,Urban,Y
+Male ,No,0,Graduate,No,2000,0,80,360,0,Rural,N
+Female,No,0,Graduate,No,4500,0,110,360,1,Urban,Y
+Male ,Yes,2,Not Graduate,No,2700,1200,140,360,1,Semiurban,N
