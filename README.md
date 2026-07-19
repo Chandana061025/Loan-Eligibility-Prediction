@@ -47,11 +47,14 @@ The project uses a loan dataset (`loan_data.csv`) containing applicant informati
 Ganacharry Sri Chandana
 ## Output
 
+### Dataset
+![Dataset](screenshots/dataset.png)
+
 ### Correlation Heatmap
 ![Heatmap](screenshots/heatmap.png)
 
 ### Confusion Matrix
 ![Confusion Matrix](screenshots/confusion_matrix.png)
 
-### Accuracy
-Accuracy: 50%
+### Model Accuracy
+![Accuracy](screenshots/accuracy.png)
